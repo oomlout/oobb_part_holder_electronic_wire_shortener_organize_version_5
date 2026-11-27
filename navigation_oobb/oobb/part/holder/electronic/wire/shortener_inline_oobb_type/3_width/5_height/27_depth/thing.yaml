@@ -1,0 +1,1914 @@
+bip_39_2_word_array:
+- rain
+- input
+bip_39_2_word_no_space: raininput
+bip_39_2_word_space: rain input
+bip_39_2_word_underscore: rain_input
+bip_39_3_word_array:
+- rain
+- input
+- round
+bip_39_3_word_no_space: raininputround
+bip_39_3_word_space: rain input round
+bip_39_3_word_underscore: rain_input_round
+bip_39_full_array:
+- rain
+- input
+- round
+- pluck
+- afraid
+- mesh
+- impose
+- original
+- laugh
+- lyrics
+- mutual
+- energy
+bip_39_full_no_space: raininputroundpluckafraidmeshimposeoriginallaughlyricsmutualenergy
+bip_39_full_space: rain input round pluck afraid mesh impose original laugh lyrics
+  mutual energy
+bip_39_full_underscore: rain_input_round_pluck_afraid_mesh_impose_original_laugh_lyrics_mutual_energy
+depth: 27
+directory: parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+height: 5
+id: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+id_no_class: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+id_no_size: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+id_no_type: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+id_oobb: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+kwargs:
+  depth: 27
+  filter: ''
+  height: 5
+  modes:
+  - 3dpr
+  navigation: true
+  oobb_details:
+    run_scad: true
+    run_solidcraft: working_scad
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: holder
+  taxonomy_4: electronic
+  taxonomy_5: wire
+  taxonomy_6: shortener_inline_oobb_type
+  taxonomy_7: 3_width
+  taxonomy_8: 5_height
+  taxonomy_9: 27_depth
+  width: 3
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+md5: b10e96f1d35049179c7ce57d90ae48a5
+md5_10: b10e96f1d3
+md5_10_upper: B10E96F1D3
+md5_5: b10e9
+md5_5_upper: B10E9
+md5_6: b10e96
+md5_6_alpha: 6wpee
+md5_6_alpha_upper: 6WPEE
+md5_6_upper: B10E96
+name: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width 5 Height
+  27 Depth
+name_no_class: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+  5 Height 27 Depth
+name_no_size: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+  5 Height 27 Depth
+name_no_type: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+  5 Height 27 Depth
+name_proper: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width 5
+  Height 27 Depth
+name_space: oobb part holder electronic wire shortener inline oobb type 3 width 5
+  height 27 depth
+name_upper: OOBB PART HOLDER ELECTRONIC WIRE SHORTENER INLINE OOBB TYPE 3 WIDTH 5
+  HEIGHT 27 DEPTH
+oobb_details:
+  depth: 27
+  height: 5
+  oobb_details:
+    run_scad: true
+    run_solidcraft: working_scad
+  oobb_type: shortener_inline
+  run_scad: true
+  run_solidcraft: working_scad
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: holder
+  taxonomy_4: electronic
+  taxonomy_5: wire
+  taxonomy_6: shortener_inline_oobb_type
+  taxonomy_7: 3_width
+  taxonomy_8: 5_height
+  taxonomy_9: 27_depth
+  width: 3
+oobb_name: shortener_inline
+oobb_type: shortener_inline
+oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      depth: 27
+      directory: parts\oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+      height: 5
+      name: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+      name_proper: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+        5 Height 27 Depth
+      name_space: oobb part holder electronic wire shortener inline oobb type 3 width
+        5 height 27 depth
+      name_upper: OOBB PART HOLDER ELECTRONIC WIRE SHORTENER INLINE OOBB TYPE 3 WIDTH
+        5 HEIGHT 27 DEPTH
+      oobb_details:
+        depth: 27
+        height: 5
+        oobb_details:
+          run_scad: true
+          run_solidcraft: working_scad
+        oobb_type: shortener_inline
+        run_scad: true
+        run_solidcraft: working_scad
+        taxonomy_1: oobb
+        taxonomy_2: part
+        taxonomy_3: holder
+        taxonomy_4: electronic
+        taxonomy_5: wire
+        taxonomy_6: shortener_inline_oobb_type
+        taxonomy_7: 3_width
+        taxonomy_8: 5_height
+        taxonomy_9: 27_depth
+        width: 3
+      oobb_type: shortener_inline
+      taxonomy_1: oobb
+      taxonomy_10: ''
+      taxonomy_11: ''
+      taxonomy_12: ''
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: holder
+      taxonomy_4: electronic
+      taxonomy_5: wire
+      taxonomy_6: shortener_inline_oobb_type
+      taxonomy_7: 3_width
+      taxonomy_8: 5_height
+      taxonomy_9: 27_depth
+      url_chat: ''
+      width: 3
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oobb_part_holder_electronic_wire\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+project_name: C:\gh\oobb_part_holder_electronic_wire
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: electronic
+taxonomy_4_capital: Electronic
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: el
+taxonomy_4_length_3: ele
+taxonomy_4_length_4: elec
+taxonomy_4_length_5: elect
+taxonomy_4_upper: ELECTRONIC
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EL
+taxonomy_4_upper_length_3: ELE
+taxonomy_4_upper_length_4: ELEC
+taxonomy_4_upper_length_5: ELECT
+taxonomy_5: wire
+taxonomy_5_capital: Wire
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: wi
+taxonomy_5_length_3: wir
+taxonomy_5_length_4: wire
+taxonomy_5_length_5: wire
+taxonomy_5_upper: WIRE
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WI
+taxonomy_5_upper_length_3: WIR
+taxonomy_5_upper_length_4: WIRE
+taxonomy_5_upper_length_5: WIRE
+taxonomy_6: shortener_inline_oobb_type
+taxonomy_6_capital: Shortener Inline Oobb Type
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sh
+taxonomy_6_length_3: sho
+taxonomy_6_length_4: shor
+taxonomy_6_length_5: short
+taxonomy_6_upper: SHORTENER_INLINE_OOBB_TYPE
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SH
+taxonomy_6_upper_length_3: SHO
+taxonomy_6_upper_length_4: SHOR
+taxonomy_6_upper_length_5: SHORT
+taxonomy_7: 3_width
+taxonomy_7_capital: 3 Width
+taxonomy_7_first_letter: '3'
+taxonomy_7_first_letter_upper: '3'
+taxonomy_7_length_1: '3'
+taxonomy_7_length_2: '3_'
+taxonomy_7_length_3: 3_w
+taxonomy_7_length_4: 3_wi
+taxonomy_7_length_5: 3_wid
+taxonomy_7_upper: 3_WIDTH
+taxonomy_7_upper_length_1: '3'
+taxonomy_7_upper_length_2: '3_'
+taxonomy_7_upper_length_3: 3_W
+taxonomy_7_upper_length_4: 3_WI
+taxonomy_7_upper_length_5: 3_WID
+taxonomy_8: 5_height
+taxonomy_8_capital: 5 Height
+taxonomy_8_first_letter: '5'
+taxonomy_8_first_letter_upper: '5'
+taxonomy_8_length_1: '5'
+taxonomy_8_length_2: '5_'
+taxonomy_8_length_3: 5_h
+taxonomy_8_length_4: 5_he
+taxonomy_8_length_5: 5_hei
+taxonomy_8_upper: 5_HEIGHT
+taxonomy_8_upper_length_1: '5'
+taxonomy_8_upper_length_2: '5_'
+taxonomy_8_upper_length_3: 5_H
+taxonomy_8_upper_length_4: 5_HE
+taxonomy_8_upper_length_5: 5_HEI
+taxonomy_9: 27_depth
+taxonomy_9_capital: 27 Depth
+taxonomy_9_first_letter: '2'
+taxonomy_9_first_letter_upper: '2'
+taxonomy_9_length_1: '2'
+taxonomy_9_length_2: '27'
+taxonomy_9_length_3: '27_'
+taxonomy_9_length_4: 27_d
+taxonomy_9_length_5: 27_de
+taxonomy_9_upper: 27_DEPTH
+taxonomy_9_upper_length_1: '2'
+taxonomy_9_upper_length_2: '27'
+taxonomy_9_upper_length_3: '27_'
+taxonomy_9_upper_length_4: 27_D
+taxonomy_9_upper_length_5: 27_DE
+thing:
+  bip_39_2_word_array:
+  - rain
+  - input
+  bip_39_2_word_no_space: raininput
+  bip_39_2_word_space: rain input
+  bip_39_2_word_underscore: rain_input
+  bip_39_3_word_array:
+  - rain
+  - input
+  - round
+  bip_39_3_word_no_space: raininputround
+  bip_39_3_word_space: rain input round
+  bip_39_3_word_underscore: rain_input_round
+  bip_39_full_array:
+  - rain
+  - input
+  - round
+  - pluck
+  - afraid
+  - mesh
+  - impose
+  - original
+  - laugh
+  - lyrics
+  - mutual
+  - energy
+  bip_39_full_no_space: raininputroundpluckafraidmeshimposeoriginallaughlyricsmutualenergy
+  bip_39_full_space: rain input round pluck afraid mesh impose original laugh lyrics
+    mutual energy
+  bip_39_full_underscore: rain_input_round_pluck_afraid_mesh_impose_original_laugh_lyrics_mutual_energy
+  classification: oobb
+  color: ''
+  components:
+  - - depth: 3
+      height: 5
+      pos:
+      - 0
+      - 0
+      - 0
+      shape: rounded_rectangle
+      size:
+      - 44
+      - 74
+      - 3
+      type: positive
+      width: 3
+  - - - depth: 27
+        h: 27
+        inclusion: laser
+        m: '#'
+        pos:
+        - -15.0
+        - -30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 3dpr
+        m: '#'
+        pos:
+        - -15.0
+        - -30.0
+        - 0
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 'true'
+        m: '#'
+        pos:
+        - -15.0
+        - -30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - depth: 27
+        h: 27
+        inclusion: laser
+        m: '#'
+        pos:
+        - 15.0
+        - -30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 3dpr
+        m: '#'
+        pos:
+        - 15.0
+        - -30.0
+        - 0
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 'true'
+        m: '#'
+        pos:
+        - 15.0
+        - -30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - depth: 27
+        h: 27
+        inclusion: laser
+        m: '#'
+        pos:
+        - -15.0
+        - 30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 3dpr
+        m: '#'
+        pos:
+        - -15.0
+        - 30.0
+        - 0
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 'true'
+        m: '#'
+        pos:
+        - -15.0
+        - 30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - depth: 27
+        h: 27
+        inclusion: laser
+        m: '#'
+        pos:
+        - 15.0
+        - 30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 3dpr
+        m: '#'
+        pos:
+        - 15.0
+        - 30.0
+        - 0
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 27
+        h: 27
+        inclusion: 'true'
+        m: '#'
+        pos:
+        - 15.0
+        - 30.0
+        - 0
+        r: 3.0
+        shape: cylinder
+        type: negative
+  - - depth: 18
+      height: 3
+      pos:
+      - 0
+      - 0
+      - 3
+      shape: rounded_rectangle
+      size:
+      - 14
+      - 44
+      - 18
+      type: positive
+      width: 1
+  - - depth: 3
+      height: 3
+      pos:
+      - 0
+      - 0
+      - 21
+      shape: rounded_rectangle
+      size:
+      - 41.0
+      - 44
+      - 3
+      type: positive
+      width: 2.8
+  - - objects:
+      - - depth: 27
+          h: 1.7
+          height: 5
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.4
+          shape: cylinder
+          type: positive
+          width: 3
+      - - depth: 27
+          h: 27
+          height: 5
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 3
+        - depth: 27
+          h: 27
+          height: 5
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 3
+        - depth: 27
+          h: 27
+          height: 5
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 3
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          pos:
+          - 0
+          - 0
+          - -27.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 27
+          h: 1.9
+          height: 5
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.9
+          r1: 1.8
+          r2: 3.6
+          shape: cylinder
+          type: positive
+          width: 3
+      - - depth: 27
+          h: 27
+          height: 5
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 3
+        - depth: 27
+          h: 27
+          height: 5
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.8
+          shape: cylinder
+          type: positive
+          width: 3
+        - depth: 27
+          h: 27
+          height: 5
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.8
+          radius: 1.8
+          shape: cylinder
+          type: positive
+          width: 3
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          pos:
+          - 0
+          - 0
+          - -27.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      - - depth: 27
+          h: 1.7
+          height: 5
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -1.7
+          r1: 1.5
+          r2: 2.9
+          shape: cylinder
+          type: positive
+          width: 3
+      - - depth: 27
+          h: 27
+          height: 5
+          inclusion: laser
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 3
+        - depth: 27
+          h: 27
+          height: 5
+          inclusion: 3dpr
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.5
+          shape: cylinder
+          type: positive
+          width: 3
+        - depth: 27
+          h: 27
+          height: 5
+          inclusion: 'true'
+          m: '#'
+          pos:
+          - 0
+          - 0
+          - -27.0
+          r: 1.5
+          radius: 1.5
+          shape: cylinder
+          type: positive
+          width: 3
+      - - objects:
+          - height: 2.5
+            inclusion: laser
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - height: 2.5
+            inclusion: 3dpr
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.4619999999999997
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - height: 2.5
+            inclusion: 'true'
+            m: '#'
+            pos:
+            - 0
+            - 0
+            - 0
+            r: 3.1734999999999998
+            shape: polyg
+            sides: 6
+            type: positive
+            width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - -0.3
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - -0.6
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          - - - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -3.25
+                      - 2.5
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 6.5
+                      - 0.3
+                      type: positive
+                      width: 3
+              - - - - height: 5
+                      inclusion: 3dpr
+                      m: '#'
+                      pos:
+                      - -1.75
+                      - -1.75
+                      - 2.8
+                      rotX: 0
+                      rotY: 0
+                      rotZ: 0
+                      shape: cube
+                      size:
+                      - 3.5
+                      - 3.5
+                      - 0.3
+                      type: positive
+                      width: 3
+          pos:
+          - 0
+          - 0
+          - -27.0
+          rot:
+          - 0
+          - 0
+          - 0
+          type: rotation
+          typetype: positive
+      pos:
+      - 0
+      - 0
+      - 27
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: p
+  components_objects:
+  - depth: 3
+    filter: ''
+    height: 5
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_plate
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    type: positive
+    width: 3
+  - depth: 27
+    filter: ''
+    height: 5
+    holes:
+    - single
+    loc:
+    - - 1
+      - 1
+    - - 3
+      - 1
+    - - 1
+      - 5
+    - - 3
+      - 5
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 0
+    save_type: none
+    shape: oobb_holes
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    type: p
+    width: 3
+  - depth: 18
+    filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 3
+    save_type: none
+    shape: oobb_plate
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    type: positive
+    width: 1
+  - depth: 3
+    filter: ''
+    height: 3
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 21
+    save_type: none
+    shape: oobb_plate
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    type: positive
+    width: 2.8
+  - depth: 27
+    filter: ''
+    height: 5
+    m: '#'
+    modes:
+    - 3dpr
+    navigation: true
+    nut: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oomp_mode: project
+    oomp_run: false
+    overhang: true
+    overwrite: true
+    pos:
+    - 0
+    - 0
+    - 27
+    radius_name: m3
+    save_type: none
+    shape: screw_countersunk
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    type: p
+    width: 3
+  components_string:
+  - oobb_plate_shape_positive_type_3_depth_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_5_height_{'run_scad':true_'run_solidcraft':'working_scad'}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_3_width_taxonomy_7_5_height_taxonomy_8_27_depth_taxonomy_9_3_width
+  - oobb_holes_shape_p_type_27_depth_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_5_height_{'run_scad':true_'run_solidcraft':'working_scad'}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_3_width_taxonomy_7_5_height_taxonomy_8_27_depth_taxonomy_9_3_width_'single'_holes_1_1_3_1_1_5_3_5_loc
+  - oobb_plate_shape_positive_type_18_depth_0_0_3_pos_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_3_height_{'run_scad':true_'run_solidcraft':'working_scad'}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_3_width_taxonomy_7_5_height_taxonomy_8_27_depth_taxonomy_9_1_width
+  - oobb_plate_shape_positive_type_3_depth_0_0_21_pos_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_3_height_{'run_scad':true_'run_solidcraft':'working_scad'}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_3_width_taxonomy_7_5_height_taxonomy_8_27_depth_taxonomy_9_2.8_width
+  - screw_countersunk_shape_p_type_m3_radius_name_27_depth_0_0_27_pos_none_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_false_oomp_run_5_height_{'run_scad':true_'run_solidcraft':'working_scad'}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_3_width_taxonomy_7_5_height_taxonomy_8_27_depth_taxonomy_9_3_width_true_nut_true_overhang
+  depth: 27
+  description: C:\gh\oobb part holder electronic wire shortener inline 3x5x0
+  description_extra: 27_depth
+  description_main: 3_width_5_height
+  directory: parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  height: 5
+  height_mm: 74
+  id: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  id_no_class: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  id_no_size: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  id_no_type: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  id_oobb: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  kwargs:
+    depth: 27
+    filter: ''
+    height: 5
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    save_type: none
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    width: 3
+  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  manufacturer: ''
+  md5: b10e96f1d35049179c7ce57d90ae48a5
+  md5_10: b10e96f1d3
+  md5_10_upper: B10E96F1D3
+  md5_5: b10e9
+  md5_5_upper: B10E9
+  md5_6: b10e96
+  md5_6_alpha: 6wpee
+  md5_6_alpha_upper: 6WPEE
+  md5_6_upper: B10E96
+  name: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width 5 Height
+    27 Depth
+  name_no_class: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+    5 Height 27 Depth
+  name_no_size: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+    5 Height 27 Depth
+  name_no_type: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+    5 Height 27 Depth
+  name_proper: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3 Width
+    5 Height 27 Depth
+  name_short: C:\Gh\Holder Electronic Wire Shortener
+  name_space: oobb part holder electronic wire shortener inline oobb type 3 width
+    5 height 27 depth
+  name_text: Oobb Part C:\Gh\Oobb Part Holder Electronic Wire Shortener Inline 3 Width
+    5 Height 27 Depth
+  name_upper: OOBB PART HOLDER ELECTRONIC WIRE SHORTENER INLINE OOBB TYPE 3 WIDTH
+    5 HEIGHT 27 DEPTH
+  oobb_details:
+    depth: 27
+    height: 5
+    oobb_details:
+      run_scad: true
+      run_solidcraft: working_scad
+    oobb_type: shortener_inline
+    run_scad: true
+    run_solidcraft: working_scad
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 3_width
+    taxonomy_8: 5_height
+    taxonomy_9: 27_depth
+    width: 3
+  oobb_name: shortener_inline
+  oobb_type: shortener_inline
+  oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    - command: text_jinja_template
+      convert_to_pdf: false
+      convert_to_png: false
+      dict_data:
+        depth: 27
+        directory: parts\oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+        height: 5
+        name: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+        name_proper: Oobb Part Holder Electronic Wire Shortener Inline Oobb Type 3
+          Width 5 Height 27 Depth
+        name_space: oobb part holder electronic wire shortener inline oobb type 3
+          width 5 height 27 depth
+        name_upper: OOBB PART HOLDER ELECTRONIC WIRE SHORTENER INLINE OOBB TYPE 3
+          WIDTH 5 HEIGHT 27 DEPTH
+        oobb_details:
+          depth: 27
+          height: 5
+          oobb_details:
+            run_scad: true
+            run_solidcraft: working_scad
+          oobb_type: shortener_inline
+          run_scad: true
+          run_solidcraft: working_scad
+          taxonomy_1: oobb
+          taxonomy_2: part
+          taxonomy_3: holder
+          taxonomy_4: electronic
+          taxonomy_5: wire
+          taxonomy_6: shortener_inline_oobb_type
+          taxonomy_7: 3_width
+          taxonomy_8: 5_height
+          taxonomy_9: 27_depth
+          width: 3
+        oobb_type: shortener_inline
+        taxonomy_1: oobb
+        taxonomy_10: ''
+        taxonomy_11: ''
+        taxonomy_12: ''
+        taxonomy_13: ''
+        taxonomy_14: ''
+        taxonomy_15: ''
+        taxonomy_2: part
+        taxonomy_3: holder
+        taxonomy_4: electronic
+        taxonomy_5: wire
+        taxonomy_6: shortener_inline_oobb_type
+        taxonomy_7: 3_width
+        taxonomy_8: 5_height
+        taxonomy_9: 27_depth
+        url_chat: ''
+        width: 3
+      dict_data_files: {}
+      dict_data_files_exists: {}
+      file_output: label_oomp.svg
+      file_template: C:\gh\oobb_part_holder_electronic_wire\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+  oomp_key: oomp_oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_27_depth
+  part_number: ''
+  project_name: C:\gh\oobb_part_holder_electronic_wire
+  short_name: ''
+  size: C:\gh\oobb_part_holder_electronic_wire_shortener_inline
+  taxonomy_1: oobb
+  taxonomy_10: ''
+  taxonomy_11: ''
+  taxonomy_12: ''
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_1_capital: Oobb
+  taxonomy_1_first_letter: o
+  taxonomy_1_first_letter_upper: O
+  taxonomy_1_length_1: o
+  taxonomy_1_length_2: oo
+  taxonomy_1_length_3: oob
+  taxonomy_1_length_4: oobb
+  taxonomy_1_length_5: oobb
+  taxonomy_1_upper: OOBB
+  taxonomy_1_upper_length_1: O
+  taxonomy_1_upper_length_2: OO
+  taxonomy_1_upper_length_3: OOB
+  taxonomy_1_upper_length_4: OOBB
+  taxonomy_1_upper_length_5: OOBB
+  taxonomy_2: part
+  taxonomy_2_capital: Part
+  taxonomy_2_first_letter: p
+  taxonomy_2_first_letter_upper: P
+  taxonomy_2_length_1: p
+  taxonomy_2_length_2: pa
+  taxonomy_2_length_3: par
+  taxonomy_2_length_4: part
+  taxonomy_2_length_5: part
+  taxonomy_2_upper: PART
+  taxonomy_2_upper_length_1: P
+  taxonomy_2_upper_length_2: PA
+  taxonomy_2_upper_length_3: PAR
+  taxonomy_2_upper_length_4: PART
+  taxonomy_2_upper_length_5: PART
+  taxonomy_3: holder
+  taxonomy_3_capital: Holder
+  taxonomy_3_first_letter: h
+  taxonomy_3_first_letter_upper: H
+  taxonomy_3_length_1: h
+  taxonomy_3_length_2: ho
+  taxonomy_3_length_3: hol
+  taxonomy_3_length_4: hold
+  taxonomy_3_length_5: holde
+  taxonomy_3_upper: HOLDER
+  taxonomy_3_upper_length_1: H
+  taxonomy_3_upper_length_2: HO
+  taxonomy_3_upper_length_3: HOL
+  taxonomy_3_upper_length_4: HOLD
+  taxonomy_3_upper_length_5: HOLDE
+  taxonomy_4: electronic
+  taxonomy_4_capital: Electronic
+  taxonomy_4_first_letter: e
+  taxonomy_4_first_letter_upper: E
+  taxonomy_4_length_1: e
+  taxonomy_4_length_2: el
+  taxonomy_4_length_3: ele
+  taxonomy_4_length_4: elec
+  taxonomy_4_length_5: elect
+  taxonomy_4_upper: ELECTRONIC
+  taxonomy_4_upper_length_1: E
+  taxonomy_4_upper_length_2: EL
+  taxonomy_4_upper_length_3: ELE
+  taxonomy_4_upper_length_4: ELEC
+  taxonomy_4_upper_length_5: ELECT
+  taxonomy_5: wire
+  taxonomy_5_capital: Wire
+  taxonomy_5_first_letter: w
+  taxonomy_5_first_letter_upper: W
+  taxonomy_5_length_1: w
+  taxonomy_5_length_2: wi
+  taxonomy_5_length_3: wir
+  taxonomy_5_length_4: wire
+  taxonomy_5_length_5: wire
+  taxonomy_5_upper: WIRE
+  taxonomy_5_upper_length_1: W
+  taxonomy_5_upper_length_2: WI
+  taxonomy_5_upper_length_3: WIR
+  taxonomy_5_upper_length_4: WIRE
+  taxonomy_5_upper_length_5: WIRE
+  taxonomy_6: shortener_inline_oobb_type
+  taxonomy_6_capital: Shortener Inline Oobb Type
+  taxonomy_6_first_letter: s
+  taxonomy_6_first_letter_upper: S
+  taxonomy_6_length_1: s
+  taxonomy_6_length_2: sh
+  taxonomy_6_length_3: sho
+  taxonomy_6_length_4: shor
+  taxonomy_6_length_5: short
+  taxonomy_6_upper: SHORTENER_INLINE_OOBB_TYPE
+  taxonomy_6_upper_length_1: S
+  taxonomy_6_upper_length_2: SH
+  taxonomy_6_upper_length_3: SHO
+  taxonomy_6_upper_length_4: SHOR
+  taxonomy_6_upper_length_5: SHORT
+  taxonomy_7: 3_width
+  taxonomy_7_capital: 3 Width
+  taxonomy_7_first_letter: '3'
+  taxonomy_7_first_letter_upper: '3'
+  taxonomy_7_length_1: '3'
+  taxonomy_7_length_2: '3_'
+  taxonomy_7_length_3: 3_w
+  taxonomy_7_length_4: 3_wi
+  taxonomy_7_length_5: 3_wid
+  taxonomy_7_upper: 3_WIDTH
+  taxonomy_7_upper_length_1: '3'
+  taxonomy_7_upper_length_2: '3_'
+  taxonomy_7_upper_length_3: 3_W
+  taxonomy_7_upper_length_4: 3_WI
+  taxonomy_7_upper_length_5: 3_WID
+  taxonomy_8: 5_height
+  taxonomy_8_capital: 5 Height
+  taxonomy_8_first_letter: '5'
+  taxonomy_8_first_letter_upper: '5'
+  taxonomy_8_length_1: '5'
+  taxonomy_8_length_2: '5_'
+  taxonomy_8_length_3: 5_h
+  taxonomy_8_length_4: 5_he
+  taxonomy_8_length_5: 5_hei
+  taxonomy_8_upper: 5_HEIGHT
+  taxonomy_8_upper_length_1: '5'
+  taxonomy_8_upper_length_2: '5_'
+  taxonomy_8_upper_length_3: 5_H
+  taxonomy_8_upper_length_4: 5_HE
+  taxonomy_8_upper_length_5: 5_HEI
+  taxonomy_9: 27_depth
+  taxonomy_9_capital: 27 Depth
+  taxonomy_9_first_letter: '2'
+  taxonomy_9_first_letter_upper: '2'
+  taxonomy_9_length_1: '2'
+  taxonomy_9_length_2: '27'
+  taxonomy_9_length_3: '27_'
+  taxonomy_9_length_4: 27_d
+  taxonomy_9_length_5: 27_de
+  taxonomy_9_upper: 27_DEPTH
+  taxonomy_9_upper_length_1: '2'
+  taxonomy_9_upper_length_2: '27'
+  taxonomy_9_upper_length_3: '27_'
+  taxonomy_9_upper_length_4: 27_D
+  taxonomy_9_upper_length_5: 27_DE
+  type: part
+  url_chat: ''
+  width: 3
+  width_mm: 44
+url_chat: ''
+width: 3

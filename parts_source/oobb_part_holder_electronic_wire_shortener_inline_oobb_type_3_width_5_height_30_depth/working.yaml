@@ -1,0 +1,38 @@
+depth: 30
+height: 5
+oobb_details:
+  depth: 30
+  height: 5
+  oobb_details:
+    run_scad: true
+    run_solidcraft: false
+  oobb_type: shortener_inline
+  run_scad: true
+  run_solidcraft: false
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: holder
+  taxonomy_4: electronic
+  taxonomy_5: wire
+  taxonomy_6: shortener_inline_oobb_type
+  taxonomy_7: 3_width
+  taxonomy_8: 5_height
+  taxonomy_9: 30_depth
+  width: 3
+oobb_type: shortener_inline
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: electronic
+taxonomy_5: wire
+taxonomy_6: shortener_inline_oobb_type
+taxonomy_7: 3_width
+taxonomy_8: 5_height
+taxonomy_9: 30_depth
+width: 3
