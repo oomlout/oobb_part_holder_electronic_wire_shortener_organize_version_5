@@ -1,0 +1,178 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+      "name": "Base",
+      "quantity": 1
+    },
+    "insert": {
+      "key": "insert",
+      "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+      "name": "Winding insert",
+      "quantity": 1
+    },
+    "cover": {
+      "key": "cover",
+      "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+      "name": "Cover",
+      "quantity": 1
+    }
+  },
+  "printed_keys": [
+    "base",
+    "insert",
+    "cover"
+  ],
+  "configuration_title": "3 \u00d7 5 / 30 mm",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Place the printed base with its open side up.",
+      "action": "Place the printed base with its open side up.",
+      "loose_parts": {
+        "base": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Seat the winding insert inside the base.",
+      "action": "Seat the winding insert inside the base.",
+      "loose_parts": {
+        "insert": 1
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Route the wire through the end openings and fit the cover.",
+      "action": "Route the wire through the end openings and fit the cover.",
+      "loose_parts": {
+        "cover": 1
+      }
+    }
+  ],
+  "physical_item_count": 3,
+  "source_sha256": {
+    "parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth/3dpr.stl": "b8129dbf07a2cb9ef094154f51891235e05e809579a9e412e4084a08f500fa5c"
+  },
+  "book": {
+    "cover_title": "Wire shortener",
+    "cover_subtitle": "3 \u00d7 5 / 30 mm",
+    "logo_svg": "source_file/oomlout_logo_unshaded_original.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oobb_part_holder_electronic_wire_shortener_version_5",
+    "project_name": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+    "details_title": "Dimensions and preparation",
+    "details": [
+      "OOBB 3 \u00d7 5 / 30 mm design.",
+      "Print one base, one winding insert and one cover.",
+      "Test the fit and wire routing before use.",
+      "Physical fit has not been verified.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+        "name": "Base",
+        "quantity": 1
+      },
+      {
+        "key": "insert",
+        "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+        "name": "Winding insert",
+        "quantity": 1
+      },
+      {
+        "key": "cover",
+        "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth",
+        "name": "Cover",
+        "quantity": 1
+      }
+    ],
+    "hardware": []
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 3
+}

@@ -3,140 +3,146 @@ $fn = 50;
 difference() {
 	union() {
 		hull() {
-			translate(v = [-17.0, 32.0, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [-15.0, 30.0, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-			translate(v = [17.0, 32.0, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [15.0, 30.0, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-			translate(v = [-17.0, -32.0, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [-15.0, -30.0, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-			translate(v = [17.0, -32.0, 0]) {
-				cylinder(h = 3, r = 5);
+			translate(v = [15.0, -30.0, 0]) {
+				cylinder(h = 3, r = 7);
 			}
-		}
-		translate(v = [12.0, 30.0, 3]) {
-			hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-			}
-		}
-		translate(v = [-12.0, 30.0, 3]) {
-			hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-			}
-		}
-		translate(v = [12.0, -30.0, 3]) {
-			hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-			}
-		}
-		translate(v = [-12.0, -30.0, 3]) {
-			hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
-				}
-			}
-		}
-		translate(v = [17.0, 23.0, 3]) {
-			cube(size = [5, 6.5, 6]);
-		}
-		translate(v = [-22.0, -29.5, 3]) {
-			cube(size = [5, 6.5, 6]);
 		}
 		translate(v = [17.0, -29.5, 3]) {
+			cube(size = [3, 59, 3]);
+		}
+		translate(v = [-20.0, -29.5, 3]) {
+			cube(size = [3, 59, 3]);
+		}
+		translate(v = [13.125, 30.0, 3]) {
+			hull() {
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+			}
+		}
+		translate(v = [-13.125, 30.0, 3]) {
+			hull() {
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+			}
+		}
+		translate(v = [13.125, -30.0, 3]) {
+			hull() {
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+			}
+		}
+		translate(v = [-13.125, -30.0, 3]) {
+			hull() {
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [-1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+				translate(v = [1.875, 0.0, 0]) {
+					cylinder(h = 6, r = 7);
+				}
+			}
+		}
+		#translate(v = [17.0, 23.0, 3]) {
 			cube(size = [5, 6.5, 6]);
 		}
-		translate(v = [-22.0, 23.0, 3]) {
+		#translate(v = [-22.0, -29.5, 3]) {
+			cube(size = [5, 6.5, 6]);
+		}
+		#translate(v = [17.0, -29.5, 3]) {
+			cube(size = [5, 6.5, 6]);
+		}
+		#translate(v = [-22.0, 23.0, 3]) {
 			cube(size = [5, 6.5, 6]);
 		}
 		translate(v = [-75, 0, 3]) {
 			hull() {
-				translate(v = [-2.0, 17.0, 0]) {
-					cylinder(h = 21, r = 5);
+				translate(v = [0.0, 6.5, 0]) {
+					cylinder(h = 21, r = 7);
 				}
-				translate(v = [2.0, 17.0, 0]) {
-					cylinder(h = 21, r = 5);
+				translate(v = [0.0, 6.5, 0]) {
+					cylinder(h = 21, r = 7);
 				}
-				translate(v = [-2.0, -17.0, 0]) {
-					cylinder(h = 21, r = 5);
+				translate(v = [0.0, -6.5, 0]) {
+					cylinder(h = 21, r = 7);
 				}
-				translate(v = [2.0, -17.0, 0]) {
-					cylinder(h = 21, r = 5);
+				translate(v = [0.0, -6.5, 0]) {
+					cylinder(h = 21, r = 7);
 				}
 			}
 		}
 		translate(v = [-75, 0, 24]) {
 			hull() {
-				translate(v = [-15.5, 17.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [-12.5, 14.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [15.5, 17.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [12.5, 14.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [-15.5, -17.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [-12.5, -14.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [15.5, -17.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [12.5, -14.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
 			}
 		}
 		translate(v = [75, 0, 0]) {
 			hull() {
-				translate(v = [-17.0, 32.0, 0]) {
-					cylinder(h = 30, r = 5);
+				translate(v = [-15.0, 30.0, 0]) {
+					cylinder(h = 30, r = 7);
 				}
-				translate(v = [17.0, 32.0, 0]) {
-					cylinder(h = 30, r = 5);
+				translate(v = [15.0, 30.0, 0]) {
+					cylinder(h = 30, r = 7);
 				}
-				translate(v = [-17.0, -32.0, 0]) {
-					cylinder(h = 30, r = 5);
+				translate(v = [-15.0, -30.0, 0]) {
+					cylinder(h = 30, r = 7);
 				}
-				translate(v = [17.0, -32.0, 0]) {
-					cylinder(h = 30, r = 5);
+				translate(v = [15.0, -30.0, 0]) {
+					cylinder(h = 30, r = 7);
 				}
 			}
 		}
@@ -2172,95 +2178,95 @@ difference() {
 		}
 		#translate(v = [75, 0, 0]) {
 			#hull() {
-				translate(v = [-17.0, 32.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [-15.0, 30.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [17.0, 32.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [15.0, 30.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [-17.0, -32.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [-15.0, -30.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
-				translate(v = [17.0, -32.0, 0]) {
-					cylinder(h = 3, r = 5);
+				translate(v = [15.0, -30.0, 0]) {
+					cylinder(h = 3, r = 7);
 				}
 			}
 		}
-		#translate(v = [87.0, 30.0, 3]) {
+		#translate(v = [88.125, 30.0, 3]) {
 			#hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
 			}
 		}
-		#translate(v = [63.0, 30.0, 3]) {
+		#translate(v = [61.875, 30.0, 3]) {
 			#hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
 			}
 		}
-		#translate(v = [87.0, -30.0, 3]) {
+		#translate(v = [88.125, -30.0, 3]) {
 			#hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
 			}
 		}
-		#translate(v = [63.0, -30.0, 3]) {
+		#translate(v = [61.875, -30.0, 3]) {
 			#hull() {
-				translate(v = [-5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, 2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, 0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [-5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [-1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
-				translate(v = [5.0, -2.0, 0]) {
-					cylinder(h = 6, r = 5);
+				translate(v = [1.875, -0.5, 0]) {
+					cylinder(h = 6, r = 7);
 				}
 			}
 		}
-		#translate(v = [92.0, 23.0, 3]) {
-			cube(size = [5, 6.5, 6]);
+		#translate(v = [91.93333333333334, 22.933333333333334, 3]) {
+			cube(size = [5.133333333333334, 6.633333333333334, 6]);
 		}
-		#translate(v = [53.0, -29.5, 3]) {
-			cube(size = [5, 6.5, 6]);
+		#translate(v = [52.93333333333333, -29.566666666666666, 3]) {
+			cube(size = [5.133333333333334, 6.633333333333334, 6]);
 		}
-		#translate(v = [92.0, -29.5, 3]) {
-			cube(size = [5, 6.5, 6]);
+		#translate(v = [91.93333333333334, -29.566666666666666, 3]) {
+			cube(size = [5.133333333333334, 6.633333333333334, 6]);
 		}
-		#translate(v = [53.0, 23.0, 3]) {
-			cube(size = [5, 6.5, 6]);
+		#translate(v = [52.93333333333333, 22.933333333333334, 3]) {
+			cube(size = [5.133333333333334, 6.633333333333334, 6]);
 		}
 		#translate(v = [60.0, -30.0, 0]) {
 			cylinder(h = 30, r = 3.25);
@@ -2276,38 +2282,38 @@ difference() {
 		}
 		#translate(v = [75, 0, 3]) {
 			#hull() {
-				translate(v = [-15.5, 20.75, 0]) {
-					cylinder(h = 24, r = 5);
+				translate(v = [-12.5, 18.75, 0]) {
+					cylinder(h = 24, r = 7);
 				}
-				translate(v = [15.5, 20.75, 0]) {
-					cylinder(h = 24, r = 5);
+				translate(v = [12.5, 18.75, 0]) {
+					cylinder(h = 24, r = 7);
 				}
-				translate(v = [-15.5, -20.75, 0]) {
-					cylinder(h = 24, r = 5);
+				translate(v = [-12.5, -18.75, 0]) {
+					cylinder(h = 24, r = 7);
 				}
-				translate(v = [15.5, -20.75, 0]) {
-					cylinder(h = 24, r = 5);
+				translate(v = [12.5, -18.75, 0]) {
+					cylinder(h = 24, r = 7);
 				}
 			}
 		}
 		#translate(v = [75, 0, 3]) {
 			#hull() {
-				translate(v = [-15.5, 30.5, 0]) {
-					cylinder(h = 19, r = 5);
+				translate(v = [-12.5, 28.5, 0]) {
+					cylinder(h = 19, r = 7);
 				}
-				translate(v = [15.5, 30.5, 0]) {
-					cylinder(h = 19, r = 5);
+				translate(v = [12.5, 28.5, 0]) {
+					cylinder(h = 19, r = 7);
 				}
-				translate(v = [-15.5, -30.5, 0]) {
-					cylinder(h = 19, r = 5);
+				translate(v = [-12.5, -28.5, 0]) {
+					cylinder(h = 19, r = 7);
 				}
-				translate(v = [15.5, -30.5, 0]) {
-					cylinder(h = 19, r = 5);
+				translate(v = [12.5, -28.5, 0]) {
+					cylinder(h = 19, r = 7);
 				}
 			}
 		}
-		#translate(v = [67.5, -37.0, 3]) {
-			cube(size = [15, 74, 6]);
+		#translate(v = [63.75, -37.0, 3]) {
+			cube(size = [22.5, 74, 6]);
 		}
 	}
 }

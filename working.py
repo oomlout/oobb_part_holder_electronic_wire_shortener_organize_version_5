@@ -37,7 +37,7 @@ def run(**kwargs):
 
     kwargs_2 = copy.deepcopy(kwargs)
     #pop run and generate variables from kwargs
-    pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg", "run_solidcraft", "solidcraft_context"]
+    pop_values = ["run_oomp_populate", "run_oomp", "run_scad", "run_action", "generate_stl", "run_svg", "run_solidcraft", "solidcraft_context", "run_publication", "slice_profiles"]
     for key in pop_values:
         kwargs_2.pop(key, None)
 
@@ -49,8 +49,7 @@ def run(**kwargs):
     if kwargs.get("run_oomp", False):
         import working_oomp
         oomp_kwargs = copy.deepcopy(kwargs_2)
-        if kwargs.get("run_solidcraft", False):
-            oomp_kwargs["wait_for_completion"] = True
+        oomp_kwargs["wait_for_completion"] = True
         working_oomp.main(**oomp_kwargs)
 
     if kwargs.get("run_scad", False):        
@@ -74,6 +73,14 @@ def run(**kwargs):
     if kwargs.get("run_solidcraft", False):
         import working_solidcraft
         working_solidcraft.main(solidcraft_context=native_context)
+
+    if kwargs.get("run_publication", False) and kwargs.get("run_scad", False) and kwargs.get("generate_stl", False):
+        import working_assembly
+        import working_navigation
+        import working_3mf
+        working_assembly.main(filter=kwargs.get("filter", ""))
+        working_navigation.main()
+        working_3mf.main(filter=kwargs.get("filter", ""), slice_profiles=kwargs.get("slice_profiles", False))
 
 
 

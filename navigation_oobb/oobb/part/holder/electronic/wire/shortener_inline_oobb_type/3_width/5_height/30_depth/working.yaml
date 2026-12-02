@@ -164,12 +164,12 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oobb_part_holder_electronic_wire\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oobb_part_holder_electronic_wire_shortener_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth
-project_name: C:\gh\oobb_part_holder_electronic_wire
+project_name: C:\gh\oobb_part_holder_electronic_wire_shortener_version_5
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''

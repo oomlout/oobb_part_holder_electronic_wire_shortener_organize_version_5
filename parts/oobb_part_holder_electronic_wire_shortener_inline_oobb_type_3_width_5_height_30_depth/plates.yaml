@@ -1,0 +1,63 @@
+project: Wire shortener · 3 × 5 · 30 mm
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 8898c350b9109cb35afe0681361564d8a4387b5e5a60b42cd38cd9ffecce0217
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth
+    name: Wire shortener · 3 × 5 · 30 mm
+    source_stls:
+    - parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_3_width_5_height_30_depth/3dpr.stl
+    source_sha256:
+    - b8129dbf07a2cb9ef094154f51891235e05e809579a9e412e4084a08f500fa5c
+    objects:
+    - name: Winding insert
+      filament: 1
+    - name: Base
+      filament: 2
+    - name: Cover
+      filament: 2
+    printed_pieces: 3
+    notes: Print the insert in black and the base and cover in teal.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 8898c350b9109cb35afe0681361564d8a4387b5e5a60b42cd38cd9ffecce0217
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 3
+    filament_changes: 121
+    filament_slots:
+    - 1
+    - 2
+    gcode_bytes: 8428880
+    warnings: ''

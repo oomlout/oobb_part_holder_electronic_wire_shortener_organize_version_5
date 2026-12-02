@@ -147,8 +147,9 @@ def get_shortener_inline(thing, **kwargs):
     depth_plate = 3
     thickness_wall = 1.5
     depth_end_plate = 6
-    wire_width = 3
+    wire_width = 7.5
     shift = (width + 2) * 15
+    clearance = 0.5
 
     #add plate
     pieces = []   
@@ -165,7 +166,35 @@ def get_shortener_inline(thing, **kwargs):
             pos1 = copy.deepcopy(pos)         
             p3["pos"] = pos1
             oobb.append_full(thing,**p3)
+            p4 = copy.deepcopy(p3)
             pieces.append(copy.deepcopy(p3))
+            #add beams to make sidewalls supported
+            if True:
+                p3 = copy.deepcopy(kwargs)
+                p3["type"] = "positive"
+                p3["shape"] = f"oobb_cube"
+                wid = 3
+                hei = (height * 15)-1 - 15
+                dep = 3
+                p3["depth"] = dep
+                p3["width"] = wid
+                p3["height"] = hei
+                pos1 = copy.deepcopy(pos)
+                pos1[2] += depth_plate
+                shift_x = ((width * 15)-1)/2 - wid/2 - thickness_wall - clearance
+                poss = []
+                if True:
+                    pos11 = copy.deepcopy(pos1)
+                    pos11[0] += shift_x
+                    poss.append(pos11)
+                    pos12 = copy.deepcopy(pos1)
+                    pos12[0] += -shift_x
+                    poss.append(pos12)
+
+                p3["pos"] = poss
+                oobb.append_full(thing,**p3)
+                #pieces.append(copy.deepcopy(p3))
+
 
         #end plates
         if True:
@@ -202,8 +231,11 @@ def get_shortener_inline(thing, **kwargs):
                 pos14[1] += -shift_y
                 poss.append(pos14)
             p3["pos"] = poss
+            #p3["m"] = "#"
             oobb.append_full(thing,**p3)
-            pieces.append(copy.deepcopy(p3))
+            p4 = copy.deepcopy(p3)
+            p4["height"] += (clearance*2)/15
+            pieces.append(copy.deepcopy(p4))
             #add cube to square off the inside corner
             if True:
                 p3 = copy.deepcopy(kwargs)
@@ -236,8 +268,12 @@ def get_shortener_inline(thing, **kwargs):
                     pos14[1] += shift_y
                     poss.append(pos14)
                 p3["pos"] = poss
+                p3["m"] = "#"
                 oobb.append_full(thing,**p3)
-                pieces.append(copy.deepcopy(p3))
+                p4 = copy.deepcopy(p3)
+                p4["width"] += (clearance*4)/15
+                p4["height"] += (clearance*4)/15
+                pieces.append(copy.deepcopy(p4))
             #add wire cutouts on end            
         
     
@@ -266,7 +302,10 @@ def get_shortener_inline(thing, **kwargs):
             p3["type"] = "positive"
             p3["shape"] = f"oobb_plate"
             p3["width"] = 1#width - 2
-            p3["height"] = 3#height - 3
+            if width == 3:
+                p3["height"] = 2  - (clearance * 4)/15
+            else:
+                p3["height"] = 3  - (clearance * 4)/15
             p3["depth"] = depth - depth_plate - depth_plate - depth_plate
             pos1 = copy.deepcopy(pos)         
             pos1[0] += -shift
@@ -278,8 +317,8 @@ def get_shortener_inline(thing, **kwargs):
             p3 = copy.deepcopy(kwargs)
             p3["type"] = "positive"
             p3["shape"] = f"oobb_plate"
-            p3["width"] = width - (thickness_wall/15)*2
-            p3["height"] = height - 2
+            p3["width"] = width - (thickness_wall/15)*2 - (clearance * 4)/15
+            p3["height"] = height - 2 - (clearance * 4)/15
             p3["depth"] = depth_plate
             pos1 = copy.deepcopy(pos)         
             pos1[0] += -shift
@@ -318,7 +357,7 @@ def get_shortener_inline(thing, **kwargs):
             p3 = copy.deepcopy(kwargs)
             p3["type"] = "negative"
             p3["shape"] = f"oobb_cube"
-            p3["width"] = 15
+            p3["width"] = 15 + wire_width
             p3["height"] = (height*15)-1
             p3["depth"] = depth_end_plate
             pos1 = copy.deepcopy(pos)

@@ -164,12 +164,12 @@ oomlout_ai_roboclick_1:
     dict_data_files: {}
     dict_data_files_exists: {}
     file_output: label_oomp.svg
-    file_template: C:\gh\oobb_part_holder_electronic_wire\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    file_template: C:\gh\oobb_part_holder_electronic_wire_shortener_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
     search_and_replace: []
   file_test: label_oomp.pdf
   retries_until_complete: 0
 oomp_key: oomp_oobb_part_holder_electronic_wire_shortener_inline_oobb_type_5_width_8_height_40_depth
-project_name: C:\gh\oobb_part_holder_electronic_wire
+project_name: C:\gh\oobb_part_holder_electronic_wire_shortener_version_5
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -351,6 +351,7 @@ thing:
       - 0
       - 0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 74
@@ -358,60 +359,91 @@ thing:
       - 3
       type: positive
       width: 5
+  - - - depth: 3
+        height: 104
+        pos:
+        - 32.0
+        - -52.0
+        - 3
+        shape: cube
+        size:
+        - 3
+        - 104
+        - 3
+        type: positive
+        width: 3
+  - - - depth: 3
+        height: 104
+        pos:
+        - -35.0
+        - -52.0
+        - 3
+        shape: cube
+        size:
+        - 3
+        - 104
+        - 3
+        type: positive
+        width: 3
   - - depth: 6
       height: 1
       pos:
-      - 19.5
+      - 20.625
       - 52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
+      - 32.75
       - 14
       - 6
       type: positive
-      width: 2.4
+      width: 2.25
   - - depth: 6
       height: 1
       pos:
-      - -19.5
+      - -20.625
       - 52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
+      - 32.75
       - 14
       - 6
       type: positive
-      width: 2.4
+      width: 2.25
   - - depth: 6
       height: 1
       pos:
-      - 19.5
+      - 20.625
       - -52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
+      - 32.75
       - 14
       - 6
       type: positive
-      width: 2.4
+      width: 2.25
   - - depth: 6
       height: 1
       pos:
-      - -19.5
+      - -20.625
       - -52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
+      - 32.75
       - 14
       - 6
       type: positive
-      width: 2.4
+      width: 2.25
   - - - depth: 6
         height: 6.5
+        m: '#'
         pos:
         - 32.0
         - 45.5
@@ -425,6 +457,7 @@ thing:
         width: 5
   - - - depth: 6
         height: 6.5
+        m: '#'
         pos:
         - -37.0
         - -52.0
@@ -438,6 +471,7 @@ thing:
         width: 5
   - - - depth: 6
         height: 6.5
+        m: '#'
         pos:
         - 32.0
         - -52.0
@@ -451,6 +485,7 @@ thing:
         width: 5
   - - - depth: 6
         height: 6.5
+        m: '#'
         pos:
         - -37.0
         - 45.5
@@ -595,31 +630,33 @@ thing:
         shape: cylinder
         type: negative
   - - depth: 31
-      height: 3
+      height: 2.8666666666666667
       pos:
       - -105
       - 0
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
       - 14
-      - 44
+      - 42.0
       - 31
       type: positive
       width: 1
   - - depth: 3
-      height: 6
+      height: 5.866666666666666
       pos:
       - -105
       - 0
       - 34
+      r: 7
       shape: rounded_rectangle
       size:
-      - 71.0
-      - 89
+      - 68.99999999999999
+      - 87.0
       - 3
       type: positive
-      width: 4.8
+      width: 4.666666666666666
   - - depth: 3
       height: 8
       m: '#'
@@ -627,6 +664,7 @@ thing:
       - 105
       - 0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 74
@@ -635,117 +673,121 @@ thing:
       type: negative
       width: 5
   - - depth: 6
-      height: 1
+      height: 1.0666666666666667
       m: '#'
       pos:
-      - 124.5
+      - 125.625
       - 52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
-      - 14
+      - 32.75
+      - 15.0
       - 6
       type: negative
-      width: 2.4
+      width: 2.25
   - - depth: 6
-      height: 1
+      height: 1.0666666666666667
       m: '#'
       pos:
-      - 85.5
+      - 84.375
       - 52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
-      - 14
+      - 32.75
+      - 15.0
       - 6
       type: negative
-      width: 2.4
+      width: 2.25
   - - depth: 6
-      height: 1
+      height: 1.0666666666666667
       m: '#'
       pos:
-      - 124.5
+      - 125.625
       - -52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
-      - 14
+      - 32.75
+      - 15.0
       - 6
       type: negative
-      width: 2.4
+      width: 2.25
   - - depth: 6
-      height: 1
+      height: 1.0666666666666667
       m: '#'
       pos:
-      - 85.5
+      - 84.375
       - -52.5
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 35.0
-      - 14
+      - 32.75
+      - 15.0
       - 6
       type: negative
-      width: 2.4
+      width: 2.25
   - - - depth: 6
-        height: 6.5
+        height: 6.633333333333334
         m: '#'
         pos:
-        - 137.0
-        - 45.5
+        - 136.93333333333334
+        - 45.43333333333333
         - 3
         shape: cube
         size:
-        - 5
-        - 6.5
+        - 5.133333333333334
+        - 6.633333333333334
         - 6
         type: negative
-        width: 5
+        width: 5.133333333333334
   - - - depth: 6
-        height: 6.5
+        height: 6.633333333333334
         m: '#'
         pos:
-        - 68.0
-        - -52.0
+        - 67.93333333333334
+        - -52.06666666666667
         - 3
         shape: cube
         size:
-        - 5
-        - 6.5
+        - 5.133333333333334
+        - 6.633333333333334
         - 6
         type: negative
-        width: 5
+        width: 5.133333333333334
   - - - depth: 6
-        height: 6.5
+        height: 6.633333333333334
         m: '#'
         pos:
-        - 137.0
-        - -52.0
+        - 136.93333333333334
+        - -52.06666666666667
         - 3
         shape: cube
         size:
-        - 5
-        - 6.5
+        - 5.133333333333334
+        - 6.633333333333334
         - 6
         type: negative
-        width: 5
+        width: 5.133333333333334
   - - - depth: 6
-        height: 6.5
+        height: 6.633333333333334
         m: '#'
         pos:
-        - 68.0
-        - 45.5
+        - 67.93333333333334
+        - 45.43333333333333
         - 3
         shape: cube
         size:
-        - 5
-        - 6.5
+        - 5.133333333333334
+        - 6.633333333333334
         - 6
         type: negative
-        width: 5
+        width: 5.133333333333334
   - - - depth: 40
         h: 40
         inclusion: laser
@@ -885,13 +927,14 @@ thing:
       - 105
       - 0
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 71.0
+      - 68.99999999999999
       - 96.5
       - 34
       type: negative
-      width: 4.8
+      width: 4.666666666666666
   - - depth: 29
       height: 7.8
       m: '#'
@@ -899,33 +942,35 @@ thing:
       - 105
       - 0
       - 3
+      r: 7
       shape: rounded_rectangle
       size:
-      - 71.0
+      - 68.99999999999999
       - 116.0
       - 29
       type: negative
-      width: 4.8
+      width: 4.666666666666666
   - - - depth: 6
         height: 119
         m: '#'
         pos:
-        - 97.5
+        - 93.75
         - -59.5
         - 3
         shape: cube
         size:
-        - 15
+        - 22.5
         - 119
         - 6
         type: negative
-        width: 15
+        width: 22.5
   - - depth: 40
       height: 8
       pos:
       - 105
       - 0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 74
@@ -12672,6 +12717,66 @@ thing:
     typ: all
     type: positive
     width: 5
+  - depth: 3
+    filter: ''
+    height: 104
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: false
+    oomp_mode: project
+    oomp_run: true
+    overwrite: true
+    pos:
+    - 33.5
+    - 0
+    - 3
+    save_type: all
+    shape: oobb_cube
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 5_width
+    taxonomy_8: 8_height
+    taxonomy_9: 40_depth
+    typ: all
+    type: positive
+    width: 3
+  - depth: 3
+    filter: ''
+    height: 104
+    modes:
+    - 3dpr
+    navigation: true
+    oobb_details:
+      run_scad: true
+      run_solidcraft: false
+    oomp_mode: project
+    oomp_run: true
+    overwrite: true
+    pos:
+    - -33.5
+    - 0
+    - 3
+    save_type: all
+    shape: oobb_cube
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: holder
+    taxonomy_4: electronic
+    taxonomy_5: wire
+    taxonomy_6: shortener_inline_oobb_type
+    taxonomy_7: 5_width
+    taxonomy_8: 8_height
+    taxonomy_9: 40_depth
+    typ: all
+    type: positive
+    width: 3
   - depth: 6
     filter: ''
     height: 1
@@ -12685,7 +12790,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - 19.5
+    - 20.625
     - 52.5
     - 3
     save_type: all
@@ -12701,7 +12806,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: positive
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
     height: 1
@@ -12715,7 +12820,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - -19.5
+    - -20.625
     - 52.5
     - 3
     save_type: all
@@ -12731,7 +12836,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: positive
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
     height: 1
@@ -12745,7 +12850,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - 19.5
+    - 20.625
     - -52.5
     - 3
     save_type: all
@@ -12761,7 +12866,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: positive
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
     height: 1
@@ -12775,7 +12880,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - -19.5
+    - -20.625
     - -52.5
     - 3
     save_type: all
@@ -12791,10 +12896,11 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: positive
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
     height: 6.5
+    m: '#'
     modes:
     - 3dpr
     navigation: true
@@ -12825,6 +12931,7 @@ thing:
   - depth: 6
     filter: ''
     height: 6.5
+    m: '#'
     modes:
     - 3dpr
     navigation: true
@@ -12855,6 +12962,7 @@ thing:
   - depth: 6
     filter: ''
     height: 6.5
+    m: '#'
     modes:
     - 3dpr
     navigation: true
@@ -12885,6 +12993,7 @@ thing:
   - depth: 6
     filter: ''
     height: 6.5
+    m: '#'
     modes:
     - 3dpr
     navigation: true
@@ -12956,7 +13065,7 @@ thing:
     width: 5
   - depth: 31
     filter: ''
-    height: 3
+    height: 2.8666666666666667
     modes:
     - 3dpr
     navigation: true
@@ -12986,7 +13095,7 @@ thing:
     width: 1
   - depth: 3
     filter: ''
-    height: 6
+    height: 5.866666666666666
     modes:
     - 3dpr
     navigation: true
@@ -13013,7 +13122,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: positive
-    width: 4.8
+    width: 4.666666666666666
   - depth: 3
     filter: ''
     height: 8
@@ -13047,7 +13156,7 @@ thing:
     width: 5
   - depth: 6
     filter: ''
-    height: 1
+    height: 1.0666666666666667
     m: '#'
     modes:
     - 3dpr
@@ -13059,7 +13168,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - 124.5
+    - 125.625
     - 52.5
     - 3
     save_type: all
@@ -13075,10 +13184,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
-    height: 1
+    height: 1.0666666666666667
     m: '#'
     modes:
     - 3dpr
@@ -13090,7 +13199,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - 85.5
+    - 84.375
     - 52.5
     - 3
     save_type: all
@@ -13106,10 +13215,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
-    height: 1
+    height: 1.0666666666666667
     m: '#'
     modes:
     - 3dpr
@@ -13121,7 +13230,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - 124.5
+    - 125.625
     - -52.5
     - 3
     save_type: all
@@ -13137,10 +13246,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
-    height: 1
+    height: 1.0666666666666667
     m: '#'
     modes:
     - 3dpr
@@ -13152,7 +13261,7 @@ thing:
     oomp_run: true
     overwrite: true
     pos:
-    - 85.5
+    - 84.375
     - -52.5
     - 3
     save_type: all
@@ -13168,10 +13277,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 2.4
+    width: 2.25
   - depth: 6
     filter: ''
-    height: 6.5
+    height: 6.633333333333334
     m: '#'
     modes:
     - 3dpr
@@ -13199,10 +13308,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 5
+    width: 5.133333333333334
   - depth: 6
     filter: ''
-    height: 6.5
+    height: 6.633333333333334
     m: '#'
     modes:
     - 3dpr
@@ -13230,10 +13339,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 5
+    width: 5.133333333333334
   - depth: 6
     filter: ''
-    height: 6.5
+    height: 6.633333333333334
     m: '#'
     modes:
     - 3dpr
@@ -13261,10 +13370,10 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 5
+    width: 5.133333333333334
   - depth: 6
     filter: ''
-    height: 6.5
+    height: 6.633333333333334
     m: '#'
     modes:
     - 3dpr
@@ -13292,7 +13401,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 5
+    width: 5.133333333333334
   - depth: 40
     filter: ''
     height: 8
@@ -13365,7 +13474,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 4.8
+    width: 4.666666666666666
   - depth: 29
     filter: ''
     height: 7.8
@@ -13396,7 +13505,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 4.8
+    width: 4.666666666666666
   - depth: 6
     filter: ''
     height: 119
@@ -13427,7 +13536,7 @@ thing:
     taxonomy_9: 40_depth
     typ: all
     type: negative
-    width: 15
+    width: 22.5
   - depth: 40
     filter: ''
     height: 8
@@ -13880,30 +13989,32 @@ thing:
     width: 5
   components_string:
   - oobb_plate_shape_positive_type_3_depth_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
-  - oobb_plate_shape_positive_type_6_depth_19.5_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_plate_shape_positive_type_6_depth_-19.5_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_plate_shape_positive_type_6_depth_19.5_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_plate_shape_positive_type_6_depth_-19.5_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
+  - oobb_cube_shape_positive_type_3_depth_33.5_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_104_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_3_width
+  - oobb_cube_shape_positive_type_3_depth_-33.5_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_104_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_3_width
+  - oobb_plate_shape_positive_type_6_depth_20.625_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_plate_shape_positive_type_6_depth_-20.625_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_plate_shape_positive_type_6_depth_20.625_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_plate_shape_positive_type_6_depth_-20.625_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
   - oobb_cube_shape_positive_type_6_depth_34.5_48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
   - oobb_cube_shape_positive_type_6_depth_-34.5_-48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
   - oobb_cube_shape_positive_type_6_depth_34.5_-48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
   - oobb_cube_shape_positive_type_6_depth_-34.5_48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
   - oobb_holes_shape_p_type_40_depth_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width_'single'_holes_1_1_5_1_1_8_5_8_loc
-  - oobb_plate_shape_positive_type_31_depth_-105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_3_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_1_width
-  - oobb_plate_shape_positive_type_3_depth_-105_0_34_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_4.8_width
+  - oobb_plate_shape_positive_type_31_depth_-105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_2.8666666666666667_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_1_width
+  - oobb_plate_shape_positive_type_3_depth_-105_0_34_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_5.866666666666666_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_4.666666666666666_width
   - oobb_plate_shape_negative_type_3_depth_105_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
-  - oobb_plate_shape_negative_type_6_depth_124.5_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_plate_shape_negative_type_6_depth_85.5_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_plate_shape_negative_type_6_depth_124.5_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_plate_shape_negative_type_6_depth_85.5_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.4_width
-  - oobb_cube_shape_negative_type_6_depth_139.5_48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
-  - oobb_cube_shape_negative_type_6_depth_70.5_-48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
-  - oobb_cube_shape_negative_type_6_depth_139.5_-48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
-  - oobb_cube_shape_negative_type_6_depth_70.5_48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
+  - oobb_plate_shape_negative_type_6_depth_125.625_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1.0666666666666667_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_plate_shape_negative_type_6_depth_84.375_52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1.0666666666666667_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_plate_shape_negative_type_6_depth_125.625_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1.0666666666666667_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_plate_shape_negative_type_6_depth_84.375_-52.5_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_1.0666666666666667_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_2.25_width
+  - oobb_cube_shape_negative_type_6_depth_139.5_48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.633333333333334_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5.133333333333334_width
+  - oobb_cube_shape_negative_type_6_depth_70.5_-48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.633333333333334_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5.133333333333334_width
+  - oobb_cube_shape_negative_type_6_depth_139.5_-48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.633333333333334_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5.133333333333334_width
+  - oobb_cube_shape_negative_type_6_depth_70.5_48.75_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.633333333333334_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5.133333333333334_width
   - oobb_holes_shape_negative_type_40_depth_105_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width_'single'_holes_1_1_5_1_1_8_5_8_loc
-  - oobb_plate_shape_negative_type_34_depth_105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_4.8_width
-  - oobb_plate_shape_negative_type_29_depth_105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7.8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_4.8_width
-  - oobb_cube_shape_negative_type_6_depth_105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_119_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_15_width
+  - oobb_plate_shape_negative_type_34_depth_105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_6.5_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_4.666666666666666_width
+  - oobb_plate_shape_negative_type_29_depth_105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_7.8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_4.666666666666666_width
+  - oobb_cube_shape_negative_type_6_depth_105_0_3_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_119_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_22.5_width
   - oobb_plate_shape_positive_type_40_depth_105_0_0_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width
   - screw_countersunk_shape_negative_type_m3_radius_name_25_depth_0_15_25_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width_true_nut_true_overhang_top_clearance
   - screw_countersunk_shape_negative_type_m3_radius_name_25_depth_0_-15_25_pos_all_typ_all_save_type_true_navigation_true_overwrite_'3dpr'_modes_project_oomp_mode_true_oomp_run_8_height_{'run_scad':true_'run_solidcraft':false}_oobb_details_oobb_taxonomy_1_part_taxonomy_2_holder_taxonomy_3_electronic_taxonomy_4_wire_taxonomy_5_shortener_inline_oobb_type_taxonomy_6_5_width_taxonomy_7_8_height_taxonomy_8_40_depth_taxonomy_9_5_width_true_nut_true_overhang_top_clearance
@@ -14060,7 +14171,7 @@ thing:
       dict_data_files: {}
       dict_data_files_exists: {}
       file_output: label_oomp.svg
-      file_template: C:\gh\oobb_part_holder_electronic_wire\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      file_template: C:\gh\oobb_part_holder_electronic_wire_shortener_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
       search_and_replace: []
     file_test: label_oomp.pdf
     retries_until_complete: 0
