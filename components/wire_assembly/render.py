@@ -29,13 +29,13 @@ scene.world = bpy.data.worlds.new("Soft studio")
 scene.world.use_nodes = True
 scene.world.node_tree.nodes['Background'].inputs[1].default_value = 0.7
 materials = {}
-for name, rgb in {"teal":(0,177,183),"black":(32,32,32),"steel":(145,148,150)}.items():
+for name, rgb in {"teal":(0,177,183),"black":(32,32,32),"steel":(145,148,150),"fastener":(45,45,48)}.items():
     material = bpy.data.materials.new(name)
     material.use_nodes = True
     bsdf = material.node_tree.nodes["Principled BSDF"]
     srgb = [v/255 for v in rgb]
     bsdf.inputs['Base Color'].default_value = (*[v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in srgb],1)
-    bsdf.inputs["Metallic"].default_value = 0.68 if name=="steel" else 0
+    bsdf.inputs["Metallic"].default_value = 0.68 if name in ("steel", "fastener") else 0
     bsdf.inputs["Roughness"].default_value = 0.4
     materials[name] = material
 camera = bpy.data.cameras.new("Orthographic")
@@ -80,8 +80,11 @@ for job in jobs:
     cam.rotation_euler = rotation.to_euler()
     camera.ortho_scale = span*1.1
     for lamp,offset,power in lights:
-        lamp.location = target+offset*span
-        lamp.rotation_euler = (-offset).to_track_quat("-Z","Y").to_euler()
+        direction = offset.copy()
+        if job['eye'][2] < 0:
+            direction.z *= -1
+        lamp.location = target+direction*span
+        lamp.rotation_euler = (-direction).to_track_quat("-Z","Y").to_euler()
         lamp.data.energy = power*(span/.1)**2
         lamp.data.size = span*3
     scene.render.resolution_x = scene.render.resolution_y = job.get("size",820)

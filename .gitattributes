@@ -4,3 +4,8 @@
 *.stl binary
 *.pdf binary
 /parts/*/assembly/assembly_instructions.html binary
+/working_assembly.py -text
+/working_scad.py -text
+/source_file/wire_hardware_checks.json -text
+/source_file/oomlout_logo_unshaded_original.svg -text
+/components/wire_assembly/** -text

@@ -58,6 +58,39 @@
       "id": "oobb_part_holder_electronic_wire_shortener_inline_oobb_type_5_width_8_height_40_depth",
       "name": "Cover",
       "quantity": 1
+    },
+    "nut": {
+      "id": "hardware_nut_m3",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5b",
+      "short_url": "https://oom.lt/a/3vb5b",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+      "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02",
+      "key": "nut",
+      "name": "M3 nut",
+      "quantity": 6
+    },
+    "insert_screw": {
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+      "md5": "e3cd4677d5af0362a39b031e37813ee4",
+      "md5_6_alpha": "8vzgm",
+      "short_url": "https://oom.lt/a/8vzgm",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+      "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02",
+      "key": "insert_screw",
+      "name": "M3 \u00d7 25 countersunk screw",
+      "quantity": 2
+    },
+    "cover_screw": {
+      "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_35_mm_length",
+      "md5": "355042ff49937139cdebcee290780697",
+      "md5_6_alpha": "22vya",
+      "short_url": "https://oom.lt/a/22vya",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_35_mm_length",
+      "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02",
+      "key": "cover_screw",
+      "name": "M3 \u00d7 35 socket-cap screw",
+      "quantity": 4
     }
   },
   "printed_keys": [
@@ -69,32 +102,53 @@
   "steps": [
     {
       "key": "step_01",
-      "title": "Place the printed base with its open side up.",
-      "action": "Place the printed base with its open side up.",
+      "title": "Seat six M3 nuts in the base\u2019s underside pockets, then place it open side up.",
+      "action": "Seat six M3 nuts in the base\u2019s underside pockets, then place it open side up.",
       "loose_parts": {
-        "base": 1
+        "base": 1,
+        "nut": 6
       }
     },
     {
       "key": "step_02",
-      "title": "Seat the winding insert inside the base.",
-      "action": "Seat the winding insert inside the base.",
+      "title": "Seat the winding insert and secure it with two M3 \u00d7 25 countersunk screws before closing the cover.",
+      "action": "Seat the winding insert and secure it with two M3 \u00d7 25 countersunk screws before closing the cover.",
       "loose_parts": {
-        "insert": 1
+        "insert": 1,
+        "insert_screw": 2
       }
     },
     {
       "key": "step_03",
-      "title": "Route the wire through the end openings and fit the cover.",
-      "action": "Route the wire through the end openings and fit the cover.",
+      "title": "Route the wire through the end openings and fit the cover over the insert.",
+      "action": "Route the wire through the end openings and fit the cover over the insert.",
       "loose_parts": {
         "cover": 1
       }
+    },
+    {
+      "key": "step_04",
+      "title": "Fasten the cover with four M3 \u00d7 35 socket-cap screws. Tighten evenly.",
+      "action": "Fasten the cover with four M3 \u00d7 35 socket-cap screws. Tighten evenly.",
+      "loose_parts": {
+        "cover_screw": 4
+      }
     }
   ],
-  "physical_item_count": 3,
+  "physical_item_count": 15,
   "source_sha256": {
-    "parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_5_width_8_height_40_depth/3dpr.stl": "21816b522818fb11dce80075e56324ec25222a48c8609347c6df08a2e81fafac"
+    "parts/oobb_part_holder_electronic_wire_shortener_inline_oobb_type_5_width_8_height_40_depth/3dpr.stl": "21816b522818fb11dce80075e56324ec25222a48c8609347c6df08a2e81fafac",
+    "working_scad.py": "74254758c877897015b9df725543c3bca2b07b8777b78f8543931ba28623158c",
+    "working_assembly.py": "44885cf78fd274db251c653cf72aa3cd208759beba3b2b999191c950c1d58c0b",
+    "source_file/wire_hardware_checks.json": "f183ab69ec8ca2a4ae8c9873279877c59ac57aa24cf771e91b7bdf42e36850fc",
+    "source_file/oomlout_logo_unshaded_original.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+    "components/wire_assembly/render.py": "077734be42587ef9cfd41c5a088e5b43164856066608d87a282efc4392ab48e0",
+    "components/wire_assembly/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/wire_assembly/assembly_booklet.py": "61133bbb457dbbf47dbdb95dda0eeb86f8be3e66ab6cdc32d082c897f407ef09",
+    "components/wire_assembly/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/wire_assembly/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/wire_assembly/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/wire_assembly/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67"
   },
   "book": {
     "cover_title": "Wire shortener",
@@ -107,6 +161,8 @@
     "details": [
       "OOBB 5 \u00d7 8 / 40 mm design.",
       "Print one base, one winding insert and one cover.",
+      "Use two M3 \u00d7 25 countersunk screws, four M3 \u00d7 35 socket-cap screws and six M3 nuts.",
+      "Fasten the insert before fitting the cover.",
       "Test the fit and wire routing before use.",
       "Physical fit has not been verified.",
       "AI-generated CAD images and instructions. Errors possible."
@@ -140,7 +196,41 @@
         "quantity": 1
       }
     ],
-    "hardware": []
+    "hardware": [
+      {
+        "id": "hardware_nut_m3",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5b",
+        "short_url": "https://oom.lt/a/3vb5b",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+        "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02",
+        "key": "nut",
+        "name": "M3 nut",
+        "quantity": 6
+      },
+      {
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+        "md5": "e3cd4677d5af0362a39b031e37813ee4",
+        "md5_6_alpha": "8vzgm",
+        "short_url": "https://oom.lt/a/8vzgm",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+        "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02",
+        "key": "insert_screw",
+        "name": "M3 \u00d7 25 countersunk screw",
+        "quantity": 2
+      },
+      {
+        "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_35_mm_length",
+        "md5": "355042ff49937139cdebcee290780697",
+        "md5_6_alpha": "22vya",
+        "short_url": "https://oom.lt/a/22vya",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_35_mm_length",
+        "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02",
+        "key": "cover_screw",
+        "name": "M3 \u00d7 35 socket-cap screw",
+        "quantity": 4
+      }
+    ]
   },
   "book_pages": [
     {
@@ -158,7 +248,7 @@
     },
     {
       "kind": "summary",
-      "number": 4
+      "number": 5
     },
     {
       "kind": "spacer",

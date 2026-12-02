@@ -39,8 +39,12 @@ def main(**kwargs):
                '[![Generated assembled and open views](3dpr_presentation.png)](./)','','## Details','',
                f"OOBB grid: {d['width']} × {d['height']}; depth: {d['depth']} mm. The printed set contains a base, winding insert and cover.",'',
                '[Print STL](3dpr.stl) · [OpenSCAD source](3dpr.scad) · [Assembly PDF](assembly/assembly_instructions.pdf) · '+f'[Hosted viewer]({hosted})','',
-               '## Parts','','Print one base, one winding insert and one cover. No separate hardware is specified for this design.','',
-               '## Assembly','',f'[Hosted viewer]({hosted}) · [Printable booklet](assembly/assembly_instructions.pdf)','']
+               '## Parts','','Print one base, one winding insert and one cover.','',
+               '| Hardware | Quantity | OOMP |','| --- | ---: | --- |']
+        for key in ('insert_screw','cover_screw','nut'):
+            item=manifest['parts'][key]
+            lines.append(f"| [{item['name']}]({item['identity_source']}) | {item['quantity']} | [{item['md5_6_alpha']}]({item['short_url']}) |")
+        lines += ['', '## Assembly','',f'[Hosted viewer]({hosted}) · [Printable booklet](assembly/assembly_instructions.pdf)','']
         for n,step in enumerate(manifest['steps'],1):
             lines += [f"### {n}. {step['action']}",'',f'[![Assembly step {n}](assembly/thumbnails/step_{n:02d}.png)](assembly/cards/step_{n:02d}.png)','']
         lines += ['Check the fit and wire routing with a physical print before use.','']

@@ -1,0 +1,34 @@
+{
+  "insert_screw": {
+    "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+    "md5": "e3cd4677d5af0362a39b031e37813ee4",
+    "md5_6_alpha": "8vzgm",
+    "short_url": "https://oom.lt/a/8vzgm",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_25_mm_length",
+    "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02"
+  },
+  "cover_25": {
+    "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+    "md5": "4eda3c10af8ed62f6ff6ae92e8c3f41e",
+    "md5_6_alpha": "32rek",
+    "short_url": "https://oom.lt/a/32rek",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length",
+    "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02"
+  },
+  "cover_35": {
+    "id": "hardware_screw_socket_cap_hex_head_black_m3_diameter_35_mm_length",
+    "md5": "355042ff49937139cdebcee290780697",
+    "md5_6_alpha": "22vya",
+    "short_url": "https://oom.lt/a/22vya",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_35_mm_length",
+    "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02"
+  },
+  "nut": {
+    "id": "hardware_nut_m3",
+    "md5": "632d2f1cf592d38bafebf6dcced02499",
+    "md5_6_alpha": "3vb5b",
+    "short_url": "https://oom.lt/a/3vb5b",
+    "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3",
+    "verification": "GitHub OOMP record and oom.lt canonical identity checked 2026-12-02"
+  }
+}
